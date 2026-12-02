@@ -1,7 +1,9 @@
-import 'package:calculator_proj/core/calculator_engine.dart';
-import 'package:calculator_proj/widgets/calculator_buttons.dart';
-import 'package:calculator_proj/widgets/calculator_display.dart';
+
 import 'package:flutter/material.dart';
+
+import '../core/calculator_engine.dart';
+import '../widgets/calculator_buttons.dart';
+import '../widgets/calculator_display.dart';
 
 class CalculatorProjScreen extends StatefulWidget {
   const CalculatorProjScreen({super.key});

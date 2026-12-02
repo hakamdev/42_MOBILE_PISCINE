@@ -1,5 +1,6 @@
-import 'package:calculator_proj/widgets/calculator_button.dart';
 import 'package:flutter/material.dart';
+
+import 'calculator_button.dart';
 
 class CalculatorButtons extends StatelessWidget {
   const CalculatorButtons({
