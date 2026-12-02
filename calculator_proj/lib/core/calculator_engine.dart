@@ -108,6 +108,12 @@ class CalculatorEngine extends ChangeNotifier {
 
   void _convertNumberToScientificNotationIfNeeded(num? number) {
     if (number == null) return _updateResult("");
+
+    /// Round to 15 significant digits (reliable precision of a double)
+    /// to hide floating-point artifacts, e.g. 9.999999999999999e+39 -> 1e+40
+    /// and 0.30000000000000004 -> 0.3
+    number = double.parse(number.toStringAsPrecision(15));
+
     if (number.abs() > 1000000000000000) {
       return _updateResult(number.toStringAsExponential());
     }
