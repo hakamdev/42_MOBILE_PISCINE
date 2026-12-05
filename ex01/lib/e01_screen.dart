@@ -8,8 +8,6 @@ class E01screen extends StatefulWidget {
 }
 
 class _E01screenState extends State<E01screen> {
-  // declare local state variables,
-  // can be initialized here, and/or in initState method.
   bool toggle = true;
 
   @override
@@ -25,7 +23,6 @@ class _E01screenState extends State<E01screen> {
                   color: Colors.green.shade800,
                   borderRadius: BorderRadius.circular(8)),
               child: Text(
-                // text value will changed based on toggle variable
                 toggle ? "A simple text" : "Hello World!",
                 style: const TextStyle(
                   fontSize: 30,
@@ -36,11 +33,7 @@ class _E01screenState extends State<E01screen> {
             const SizedBox(height: 12),
             ElevatedButton(
               onPressed: () {
-                // call setState and change state variables to
-                // see the change reflected on UI.
-                // setState will notify the framework that state has changed,
-                // and framework will update the affected Widgets, in this case,
-                // the Text Widget.
+                print("Button pressed");
                 setState(() {
                   toggle = !toggle;
                 });
